@@ -59,3 +59,7 @@ Feel free to check out the [Strapi GitHub repository](https://github.com/strapi/
 ---
 
 <sub>🤫 Psst! [Strapi is hiring](https://strapi.io/careers).</sub>
+
+# Note:
+
+1. Strapi plugin Sentry => https://market.strapi.io/plugins/@strapi-plugin-sentry?_gl=1*1p2wua1*_gcl_au*MzYwNjEzOTEuMTc2MjUyNTU0Nw..
