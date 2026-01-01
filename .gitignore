@@ -1,0 +1,65 @@
+############################
+# Strapi CMS
+############################
+
+# Dependencies
+cms/node_modules/
+
+# Build outputs
+cms/dist/
+cms/build/
+
+# Environment variables
+cms/.env
+cms/.env.*
+
+# Strapi specific
+cms/.strapi/
+cms/.strapi-updater.json
+cms/.strapi-cloud.json
+cms/license.txt
+cms/exports/
+
+# Logs and databases
+cms/*.log
+cms/logs/
+cms/*.sql
+cms/*.sqlite
+cms/*.sqlite3
+cms/.tmp/
+
+# TypeScript build info
+cms/.tsbuildinfo
+cms/**/*.tsbuildinfo
+
+# ESLint cache
+cms/.eslintcache
+
+# Uploads (keep structure but ignore files)
+cms/public/uploads/*
+!cms/public/uploads/.gitkeep
+
+# Coverage reports
+cms/coverage/
+
+# OS files
+cms/.DS_Store
+cms/.AppleDouble
+cms/.LSOverride
+cms/Icon
+cms/.Spotlight-V100
+cms/.Trashes
+cms/._*
+cms/Thumbs.db
+cms/ehthumbs.db
+cms/Desktop.ini
+cms/$RECYCLE.BIN/
+
+# IDE
+cms/.idea/
+cms/.vscode/
+cms/*.swp
+cms/*.swo
+cms/*.swn
+cms/*.swm
+
