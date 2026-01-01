@@ -8,5 +8,8 @@ module.exports = ({ env }) => ({
       sendMetadata: true,
     },
   },
+  seo: {
+    enabled: true,
+  },
   // ...
 });

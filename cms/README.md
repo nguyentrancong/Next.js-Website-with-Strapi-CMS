@@ -63,3 +63,6 @@ Feel free to check out the [Strapi GitHub repository](https://github.com/strapi/
 # Note:
 
 1. Strapi plugin Sentry => https://market.strapi.io/plugins/@strapi-plugin-sentry?_gl=1*1p2wua1*_gcl_au*MzYwNjEzOTEuMTc2MjUyNTU0Nw..
+
+2. Strapi plugin SEO => https://market.strapi.io/plugins/@strapi-community-plugin-seo#install-now-section
+   npm install @strapi-community/plugin-seo
