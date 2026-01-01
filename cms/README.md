@@ -69,3 +69,6 @@ Feel free to check out the [Strapi GitHub repository](https://github.com/strapi/
 
 3. Documentation - API Documentation Generator => https://market.strapi.io/plugins/@strapi-plugin-documentation?_gl=1*zvpwv2*_gcl_au*MzYwNjEzOTEuMTc2MjUyNTU0Nw..
    npm install @strapi/plugin-documentation
+
+4. CKEditor 5 - Official Integration => https://market.strapi.io/plugins/@ckeditor-strapi-plugin-ckeditor?_gl=1*1l42iry*_gcl_au*MzYwNjEzOTEuMTc2MjUyNTU0Nw..
+   npm install @ckeditor/strapi-plugin-ckeditor
