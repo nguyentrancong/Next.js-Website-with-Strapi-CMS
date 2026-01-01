@@ -66,3 +66,6 @@ Feel free to check out the [Strapi GitHub repository](https://github.com/strapi/
 
 2. Strapi plugin SEO => https://market.strapi.io/plugins/@strapi-community-plugin-seo#install-now-section
    npm install @strapi-community/plugin-seo
+
+3. Documentation - API Documentation Generator => https://market.strapi.io/plugins/@strapi-plugin-documentation?_gl=1*zvpwv2*_gcl_au*MzYwNjEzOTEuMTc2MjUyNTU0Nw..
+   npm install @strapi/plugin-documentation
